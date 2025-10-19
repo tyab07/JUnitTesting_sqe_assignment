@@ -1,0 +1,3 @@
+a,b,operation,expectedError
+10,0,divide,Cannot divide by zero
+5,abc,add,NumberFormatException
